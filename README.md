@@ -26,4 +26,4 @@ Set `LIMIT_TX_POWER` to `1` to cap the maximum TX power (default `WIFI_POWER_8_5
 
 ## License
 
-Choose a license (for example MIT) before publishing.
+MIT, see the LICENSE file.
